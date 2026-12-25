@@ -1,0 +1,5 @@
+.env
+**/.env
+**/.env.*
+backend/RentAssure.API/appsettings.Development.json
+backend/RentAssure.API/Properties/launchSettings.json
